@@ -1,14 +1,14 @@
 # Mon Premier Projet
 
-Bienvenu dans ce projet de demonstration.
+Bienvenue dans ce projet de démonstration.
 
-Ce projet sert a apprendre comment fonctionne les Pull Requests sur GitHub.
+Ce projet sert à apprendre comment fonctionnent les Pull Requests sur GitHub.
 
-## Fonctionnalites
+## Fonctionnalités
 
 - Exemple de code simple
-- Strucutre de base d'un projet
+- Structure de base d'un projet
 
 ## Installation
 
-Cloner le depot, puis lancer le script principal.
+Cloner le dépôt, puis lancer le script principal.
